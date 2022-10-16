@@ -1,0 +1,1 @@
+Each bee has an important role in its hive. Your job is to take out bees outside and dispatch them to collect nectar. You must avoid obstacles and make sure your bees stay calm before sunset, that is when bees must pack up and head back home! If you couldn't manage to come back with a good amount of bees you'll be sacrificed to Queen Bee! There shall be no failures in this hive.
