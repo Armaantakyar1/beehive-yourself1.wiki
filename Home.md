@@ -1,36 +1,43 @@
 # Bee the Collector
 
-## Table of Contents
-1. Overview
+## Table of Contents:-
+1. Overview:
  - Concept
  - Target audience
  - Genre
  - Game flow summary
-2. Theme
-3. Gameplay 
+ - Theme
+
+2. Gameplay: 
  - Game pillars
  - Objective
  - Game loop
  - Game Progression
  - Puzzle Structure
-4. Goal of the game
-5. Levels
+
+3. Goal of the game
+
+4. Levels:
  - Introduction level
  - Local farm
  - Town Farm
-6. Mechanics
-7. Characters
+
+5. Mechanics:
+
+6. Characters:
  - Appearance
  - Abilities
  - Enemy AI
  - Friendly AI
-8. Interface
-   Visual System
+
+7. Interface:
+   Visual System-
  - HUD
  - Menus
- - Camera 
-   Control system
+ - Camera
+ 
+   Control system-
  - Audio and Sound effects
  - Game art / Art style
-9. Style
+
 
