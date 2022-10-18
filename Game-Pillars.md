@@ -1,4 +1,3 @@
-GAME PILLARS
 Resource Management:
 The player has to manage his swarm of bees that are responsible to collect nectar from flowers around the level by dispatching and guiding them in groups and retrieve them back to the hive. The player bee is also responsible for managing the bees from obstacles to pass the level.
 
