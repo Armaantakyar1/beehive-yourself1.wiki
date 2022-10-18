@@ -1,3 +1,5 @@
+## Objective
+
 ## Game Pillars
 - Resource Management:
 The player has to manage his swarm of bees that are responsible to collect nectar from flowers around the level by dispatching and guiding them in groups and retrieve them back to the hive. The player bee is also responsible for managing the bees from obstacles to pass the level.
@@ -7,3 +9,9 @@ The player gets to roam around each level and revisit areas to look for options 
 
 - Obstacles:
 The bee faces obstacles like humans in each level, slowing the bees down or even killing them to make sure they do not disturb them or get close to the flowers and plants. 
+
+## Game Loop
+
+## Game Progression
+
+## Puzzle Structure
