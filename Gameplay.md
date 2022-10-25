@@ -11,6 +11,8 @@ The player gets to roam around each level and revisit areas to look for options 
 The bee faces obstacles like humans in each level, slowing the bees down or even killing them to make sure they do not disturb them or get close to the flowers and plants. 
 
 ## Game Loop
+- Exploration:
+The player gets to roam around the level looking for nectar and gets to revisit areas for more resources and understanding.
 
 ## Game Progression
 
